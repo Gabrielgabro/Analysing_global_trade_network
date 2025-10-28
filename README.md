@@ -1,1 +1,1 @@
-Please review the project description and the accompanying PDF file to learn more about the project. As this is uploaded one year after the project, I managed to somehow lose the code unfortunately 
+This was a group project where we analysed global trade networks using apache spark, HDFS and NetworkX. My responsibility was the coding itself and the subsequent graphs analysing the trade flow of weapons and semi-conductors. Please review the accompanying PDF file to learn more about the project. 
